@@ -1,0 +1,92 @@
+
+  *{
+    margin: 0;
+    padding:0;
+  }
+    html,body {
+        height: 100%;
+        width:100%;
+        box-sizing: border-box;
+    }
+
+    .login-container ,.Registration-container{
+        min-height: 100vh;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 30px 15px;
+    }
+
+    .login-card,.Registration-card {
+        background-color: white;
+        width: 100%;
+        max-width: 640px;
+        padding: 50px;
+        border-radius: 22px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    .login-card h1,.Registration-card h1 {
+        text-align: center;
+        font-size: 36px;
+        font-weight: bold;
+        color: #333;
+    }
+
+    .subtitle {
+        text-align: center;
+        color: #777;
+        font-size: 20px;
+        margin-bottom: 35px;
+    }
+
+    .form-label {
+        font-weight: bold;
+        font-size: 18px;
+        color: #444;
+    }
+
+    .form-control {
+    height: 45px;
+    font-size: 15px;
+    border-radius: 8px;
+    background-color: white;
+    color: #333;
+}
+
+    .login-btn,.Register-btn {
+    height: 45px;
+    background-color: #667eea;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+    .login-btn:hover,.Register-btn:hover {
+        background-color: #5269d8;
+        color: white;
+    }
+
+    .register-link ,.login-link{
+        text-align: center;
+        margin-top: 30px;
+        font-size: 18px;
+        color: #666;
+    }
+
+    .register-link a {
+        color: #667eea;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    @media (max-width: 576px) {
+        .login-card {
+            padding: 30px 22px;
+        }
+    }
+
