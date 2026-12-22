@@ -1,0 +1,101 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2efff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: white;
+    width: 500px;
+    padding: 30px;
+
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #ccc;
+}
+
+h1 {
+    text-align: center;
+    color: #29245c;
+}
+
+.input-box {
+    display: flex;
+    gap: 10px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 7px;
+
+    cursor: pointer;
+    color: white;
+}
+
+#addBtn {
+    background-color: purple;
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+
+    margin: 20px 0;
+    padding: 12px;
+
+    background-color: #eaf2ff;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px;
+    margin-bottom: 10px;
+
+    background-color: #f5f5f5;
+    border-radius: 7px;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.deleteBtn {
+    background-color: red;
+}
+
+button:hover {
+    opacity: 0.8;
+}
